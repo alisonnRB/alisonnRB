@@ -66,6 +66,14 @@ O [GT-BAITA](https://gt-baita.ifrs.edu.br) está modernizando a CAFe, a federaç
 
 Técnico em Informática e graduando em Análise e Desenvolvimento de Sistemas no **IFRS**.
 
+## 🐍 Minhas contribuições, versão cobrinha
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alisonnRB/alisonnRB/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alisonnRB/alisonnRB/output/github-snake.svg" />
+  <img alt="Cobrinha comendo o gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/alisonnRB/alisonnRB/output/github-snake.svg" />
+</picture>
+
 ---
 
 <details>
