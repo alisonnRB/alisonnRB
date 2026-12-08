@@ -58,9 +58,17 @@ O [GT-BAITA](https://gt-baita.ifrs.edu.br) está modernizando a CAFe, a federaç
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
-## 📂 Projeto pessoal em destaque
+## 📂 Projetos pessoais (com demo ao vivo)
 
-**[IHM](https://github.com/alisonnRB/IHM):** rede social para escrever e ler livros por capítulos, com feed, enquetes, comentários, seguidores e chat em tempo real. React + Vite, API REST em PHP 8.2 com WebSocket, login via OpenID Connect com Keycloak e Docker Compose.
+| Projeto | O que é | Stack | Links |
+|---|---|---|---|
+| **IHM** | Rede social para escrever e ler livros por capítulos, com chat em tempo real | React, PHP 8.2, WebSocket, login OIDC com Keycloak, Docker | [demo](https://ihm-teal.vercel.app) · [código](https://github.com/alisonnRB/IHM) |
+| **LookJeans** | E-commerce de moda plus size com painel administrativo e checkout em transação | Laravel, Inertia, React, MariaDB, PHPUnit | [demo](https://lookjean.onrender.com) · [código](https://github.com/alisonnRB/LookJean) |
+| **myQuest** | Quizzes de estudo gerados com IA, com saída estruturada validada no servidor | Node.js, Express, Angular, TypeScript, Gemini, Zod | [demo](https://my-quest-iota.vercel.app) · [código](https://github.com/alisonnRB/myQuest) |
+| **Palabraria** | Dicionário ilustrado de espanhol com fluxo de moderação por professores | Laravel, React, MariaDB, Caddy | [demo](https://palabraria.vercel.app) · [código](https://github.com/alisonnRB/palabraria) |
+| **Color Analist** | Extrai a paleta de cores de imagens (k-means em OKLab), com contraste WCAG | Laravel, Vue 3, Pinia, Docker | [demo](https://color-analist.vercel.app) · [código](https://github.com/alisonnRB/Color-Analist) |
+
+Todos os projetos, com prints e detalhes, estão no meu **[portfólio](https://alisonbatista.vercel.app)**.
 
 ## 🎓 Formação
 
@@ -87,6 +95,8 @@ At **GT-BAITA** (IFRS + RNP, Brazil's national research and education network) I
 
 Open source: merged PR in the Italian government's official OpenID Federation SDK ([spid-cie-oidc-django](https://github.com/italia/spid-cie-oidc-django/pull/333)), code adopted into [iam-proxy-italia](https://github.com/italia/iam-proxy-italia/pull/288), plus contributions to satosa-federation and IdentityPython's pyop.
 
-🔎 **Open to** Backend, Python or IAM / Digital Identity roles: remote, hybrid or on-site in southern Brazil. Reach me on [LinkedIn](https://www.linkedin.com/in/alisonrbatista/).
+🔎 **Open to** Backend, Python or IAM / Digital Identity roles: remote, hybrid or on-site in southern Brazil. Reach me on [LinkedIn](https://www.linkedin.com/in/alisonrbatista/) or by [email](mailto:alisonbatista.contato@gmail.com).
+
+Projects with live demos (IHM, LookJeans, myQuest, Palabraria, Color Analist) are in my **[portfolio](https://alisonbatista.vercel.app)**.
 
 </details>
